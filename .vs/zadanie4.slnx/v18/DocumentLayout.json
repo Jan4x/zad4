@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\zadanie4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\models\\odpowiedzi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\models\\odpowiedzi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\views\\quiz\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\views\\quiz\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\models\\pytanie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\models\\pytanie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\models\\profiluzytkownika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\models\\profiluzytkownika.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\models\\quizmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\models\\quizmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\views\\quiz\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\views\\quiz\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Migrations\\20260313104006_AddImie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:zadanie4\\Migrations\\20260313104006_AddImie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Migrations\\20260313101851_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:zadanie4\\Migrations\\20260313101851_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|c:\\users\\user\\source\\repos\\zadanie4\\zadanie4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF81F288-2B30-4C3E-6F2D-1E66826A212D}|zadanie4\\zadanie4.csproj|solutionrelative:zadanie4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260313104006_AddImie.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Migrations\\20260313104006_AddImie.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Migrations\\20260313104006_AddImie.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Migrations\\20260313104006_AddImie.cs",
+              "RelativeToolTip": "zadanie4\\Migrations\\20260313104006_AddImie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:40:06.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260313101851_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Migrations\\20260313101851_InitialCreate.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Migrations\\20260313101851_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Migrations\\20260313101851_InitialCreate.cs",
+              "RelativeToolTip": "zadanie4\\Migrations\\20260313101851_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:18:51.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "result.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Views\\quiz\\result.cshtml",
+              "RelativeDocumentMoniker": "zadanie4\\Views\\quiz\\result.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Views\\quiz\\result.cshtml",
+              "RelativeToolTip": "zadanie4\\Views\\quiz\\result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T21:40:11.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Views\\quiz\\Index.cshtml",
+              "RelativeDocumentMoniker": "zadanie4\\Views\\quiz\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Views\\quiz\\Index.cshtml",
+              "RelativeToolTip": "zadanie4\\Views\\quiz\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-12T21:39:16.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "zadanie4\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:28:18.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "quizmodel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\quizmodel.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Models\\quizmodel.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\quizmodel.cs",
+              "RelativeToolTip": "zadanie4\\Models\\quizmodel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:25:06.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Program.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Program.cs",
+              "RelativeToolTip": "zadanie4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:23:48.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "zadanie4\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwBUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:18:05.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Odpowiedzi.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\Odpowiedzi.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Models\\Odpowiedzi.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\Odpowiedzi.cs",
+              "RelativeToolTip": "zadanie4\\Models\\Odpowiedzi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T21:09:04.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProfilUzytkownika.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\ProfilUzytkownika.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Models\\ProfilUzytkownika.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\ProfilUzytkownika.cs",
+              "RelativeToolTip": "zadanie4\\Models\\ProfilUzytkownika.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:47:12.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pytanie.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\Pytanie.cs",
+              "RelativeDocumentMoniker": "zadanie4\\Models\\Pytanie.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\zadanie4\\zadanie4\\Models\\Pytanie.cs",
+              "RelativeToolTip": "zadanie4\\Models\\Pytanie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T20:46:59.816Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
